@@ -139,6 +139,7 @@ Making and reworking media a class watches or listens to.
 - **[Edpuzzle](https://edpuzzle.com/)** — Embeds questions inside a video and stops playback until they are answered. `Freemium` `Web`
 - **[ElevenLabs](https://elevenlabs.io/)** — Narration in many languages, which gets a reading passage into audio without recording it. `Freemium` `Web` `API`
 - **[Loom](https://www.loom.com/)** — Screen recordings with automatic chapters, which answers the same question once instead of thirty times. `Freemium` `Web` `Windows` `macOS` `Browser Extension`
+- **[Orkas](https://orkas.ai/)** — Creates timed subtitles from lesson recordings and lets teachers review the captions against the transcript before sharing. `Open Source` `Windows` `macOS`
 - **[Otter.ai](https://otter.ai/)** — Transcribes a lecture so absent students get the words rather than somebody's notes. `Freemium` `Web` `iOS` `Android`
 - **[Suno](https://suno.com/)** — Songs from a prompt, which is a real memorisation aid in a primary classroom. `Freemium` `Web` `iOS` `Android`
 - **[Synthesia](https://www.synthesia.io/)** — Presenter video from a script, useful for a lesson that has to be delivered the same way twice. `Paid` `Web` `API`
